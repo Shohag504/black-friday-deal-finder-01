@@ -1,0 +1,65 @@
+/* DealSleuth — original design: near-black header, warm amber accents, plain readable type. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1c1a17; background: #faf7f2; line-height: 1.5; }
+a { color: #8a4b00; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+.masthead { background: #17130e; color: #fdf6ec; padding: 28px 0 24px; }
+.brand { margin: 0 0 8px; font-size: 15px; letter-spacing: .04em; }
+.brand a { color: #ffb340; text-decoration: none; font-weight: 800; font-size: 22px; }
+.brand .tag { background: #c22e2e; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 12px; font-weight: 700; margin-left: 8px; }
+.masthead h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; }
+.masthead .sub { margin: 0; color: #e8dcc8; max-width: 720px; }
+.intro { margin: 20px 0 8px; }
+.stats { margin: 0 0 16px; font-size: 15px; }
+.filters { background: #fff; border: 1px solid #e3d9c8; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+.filters .search { display: block; font-weight: 700; margin-bottom: 10px; }
+.filters .search input { width: 100%; margin-top: 4px; padding: 10px; font-size: 16px; border: 1px solid #b9a98d; border-radius: 6px; }
+.filters .group { margin: 10px 0; }
+.filters .group span { font-weight: 700; margin-right: 6px; }
+.chip { border: 1px solid #b9a98d; background: #fff; border-radius: 999px; padding: 5px 12px; margin: 2px; font-size: 14px; cursor: pointer; }
+.chip.on { background: #17130e; color: #ffb340; border-color: #17130e; font-weight: 700; }
+.sort select { padding: 8px; font-size: 15px; border: 1px solid #b9a98d; border-radius: 6px; background: #fff; }
+.count { color: #6b5d49; margin: 4px 0 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.card { background: #fff; border: 1px solid #e3d9c8; border-radius: 10px; padding: 14px; }
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.store { font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; }
+.verdict { font-size: 12px; font-weight: 800; border-radius: 4px; padding: 2px 7px; white-space: nowrap; }
+.verdict-low { background: #0b6e3a; color: #fff; }
+.verdict-real { background: #ffb340; color: #17130e; }
+.verdict-solid { background: #dfe9ff; color: #1d3f8f; }
+.verdict-routine { background: #eee7da; color: #6b5d49; }
+.card-name { margin: 10px 0 4px; font-size: 18px; line-height: 1.3; }
+.card-name a { color: #1c1a17; text-decoration: none; }
+.card-name a:hover { text-decoration: underline; }
+.card-cat { margin: 0 0 8px; color: #6b5d49; font-size: 13px; }
+.card-price { margin: 0 0 2px; }
+.sale { font-size: 26px; font-weight: 800; color: #c22e2e; }
+.usual { color: #6b5d49; }
+.pct { background: #c22e2e; color: #fff; font-weight: 800; border-radius: 4px; padding: 1px 6px; font-size: 14px; }
+.card-save { margin: 0 0 8px; font-weight: 700; }
+.card-why { margin: 0 0 8px; font-size: 14px; }
+.card-checked { margin: 0 0 12px; font-size: 12px; color: #6b5d49; }
+.btn { display: inline-block; background: #c22e2e; color: #fff; font-weight: 700; text-decoration: none; border-radius: 6px; padding: 9px 14px; }
+.btn.big { font-size: 17px; padding: 12px 20px; }
+.details { margin-left: 10px; font-size: 14px; }
+.empty { background: #fff; border: 1px solid #e3d9c8; border-radius: 10px; padding: 20px; }
+.how { background: #fff; border: 1px solid #e3d9c8; border-radius: 10px; padding: 16px; margin: 24px 0; }
+.how h2 { margin-top: 0; }
+.back { margin: 20px 0 0; }
+.detail { background: #fff; border: 1px solid #e3d9c8; border-radius: 10px; padding: 18px; margin-top: 12px; }
+.detail h2 { margin: 10px 0 4px; font-size: 24px; }
+.detail-price { margin: 12px 0 4px; }
+.detail-price .sale { font-size: 34px; }
+.compare { background: #fff; border: 1px solid #e3d9c8; border-radius: 10px; padding: 16px; margin: 16px 0 24px; }
+.compare h2 { margin-top: 0; }
+.compare table { width: 100%; border-collapse: collapse; }
+.compare th, .compare td { text-align: left; padding: 8px; border-bottom: 1px solid #eee7da; }
+.compare tr.here td { font-weight: 800; background: #fff7e8; }
+.compare-note { font-size: 13px; color: #6b5d49; }
+.foot { color: #6b5d49; font-size: 13px; padding: 8px 16px 32px; }
+@media (max-width: 640px) {
+  .masthead h1 { font-size: 24px; }
+  .sale { font-size: 22px; }
+  .grid { grid-template-columns: 1fr; }
+}
